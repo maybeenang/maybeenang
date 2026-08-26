@@ -1,4 +1,4 @@
-# Hi, I'm Enang 👋
+# Hi, I'm maybeenang 👋
 
 I am a developer who learns by building. My repositories are where I explore ideas, turn them into working projects, and improve my skills through real implementation.
 
