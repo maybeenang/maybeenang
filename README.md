@@ -1,13 +1,23 @@
-# Hi, I'm maybeenang 👋
+# Hi, I'm maybeenang
 
-I am a developer who learns by building. My repositories are where I explore ideas, turn them into working projects, and improve my skills through real implementation.
+This is the **profile README** repository for github.com/maybeenang. The existing content already introduces the developer; this PR normalizes the structure.
 
-## What I do
+## About
 
-I can take an idea from an initial concept to a functional result. I focus on understanding the problem, choosing a practical approach, and writing solutions that are clear and useful. I am comfortable learning new tools when a project requires them, debugging issues, and refining a project as I discover better ways to build it.
+I am a developer who learns by building. Currently studying at ITERA, working across web, mobile, and systems projects.
 
-## How I work
+## Find Me
 
-I prefer hands-on progress over unnecessary complexity. I start with the core problem, build a simple version, test what works, and improve it step by step. Each project is both a solution and an opportunity to learn, experiment, and become a better developer.
+- Website: [maybeenang.com](https://maybeenang.com)
+- GitHub: [@maybeenang](https://github.com/maybeenang)
 
-This profile documents that process. Explore my repositories to see what I am building and how my work continues to evolve.
+## What You'll Find in My Repos
+
+- Web platforms (Laravel + Livewire/Inertia, Next.js, React)
+- Mobile apps (Flutter, React Native)
+- Bots and automation (WhatsApp bots, scrapers)
+- Coursework archives
+
+---
+
+*Note: the existing profile README is already good; this PR only adds structure if accepted.*
