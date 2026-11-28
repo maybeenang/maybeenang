@@ -1,6 +1,6 @@
-# Hi, I'm maybeenang
+# maybeenang
 
-This is the **profile README** repository for github.com/maybeenang. The existing content already introduces the developer; this PR normalizes the structure.
+Profile repository for **maybeenang** on GitHub.
 
 ## About
 
@@ -18,6 +18,6 @@ I am a developer who learns by building. Currently studying at ITERA, working ac
 - Bots and automation (WhatsApp bots, scrapers)
 - Coursework archives
 
----
+## License
 
-*Note: the existing profile README is already good; this PR only adds structure if accepted.*
+No license declared.
